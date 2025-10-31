@@ -1,0 +1,13 @@
+.vs
+EstacionamentoConsole/bin
+EstacionamentoConsole/obj
+EstacionamentoConsole_BLL/bin
+EstacionamentoConsole_BLL/obj
+EstacionamentoConsole_Class/bin
+EstacionamentoConsole_Class/obj
+EstacionamentoConsole_DAO/bin
+EstacionamentoConsole_DAO/obj
+EstacionamentoConsole_Framework/bin
+EstacionamentoConsole_Framework/obj
+EstacionamentoConsole_Tests/bin
+EstacionamentoConsole_Tests/obj
